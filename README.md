@@ -1,0 +1,2 @@
+# Deletion
+C++ lab task
